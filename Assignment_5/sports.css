@@ -1,0 +1,102 @@
+/* Sports category - styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    background: #f4fbf7;
+    color: #162f1f
+}
+
+.wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 18px
+}
+
+.top {
+    background: #fff;
+    border-bottom: 1px solid #e6efe8
+}
+
+.brand {
+    color: #0b7a4a;
+    text-decoration: none;
+    font-weight: 700
+}
+
+nav a {
+    color: #46624f;
+    margin-left: 12px;
+    text-decoration: none;
+    padding: 6px 8px;
+    border-radius: 6px
+}
+
+.active {
+    background: rgba(11, 122, 74, 0.08);
+    color: #0b7a4a
+}
+
+.hero.small.sports-hero {
+    padding: 30px 18px;
+    background: linear-gradient(90deg, #ecfbef, #f7fffb);
+    border-radius: 8px;
+    margin: 18px 0
+}
+
+.grid {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #eaf3ec;
+    padding: 14px;
+    border-radius: 8px;
+    flex: 1 1 240px;
+    text-align: center
+}
+
+.thumbnail {
+    font-size: 48px;
+    margin-bottom: 8px
+}
+
+.price {
+    color: #0b7a4a;
+    font-weight: 700;
+    margin: 8px 0
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #0b7a4a;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none
+}
+
+footer {
+    padding: 18px;
+    text-align: center;
+    color: #666;
+    margin-top: 28px;
+    background: #ecfbef
+}
+
+@media(max-width:720px) {
+    .grid {
+        flex-direction: column
+    }
+
+    .wrap {
+        padding: 14px
+    }
+}
